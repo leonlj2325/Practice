@@ -2,6 +2,8 @@
 
 A React-based local AI agent interface with an animated robot icon and multi-line command input. Commands are sent to a Zapier webhook, enabling seamless automation and integration with over 7,000 apps.
 
+> **Updated**: Now successfully connected to GitHub repository!
+
 # Step 1: Clone the Repo
 📥 Learn how to easily download a GitHub repository in just 2 minutes with this guide: [https://youtu.be/m0wi6zf21FU](https://youtu.be/m0wi6zf21FU)
 
